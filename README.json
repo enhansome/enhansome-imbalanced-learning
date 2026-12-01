@@ -79,10 +79,10 @@
                     "language": "Python",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-24T13:21:26Z",
-                    "open_issues": 454,
+                    "open_issues": 456,
                     "owner": "joblib",
                     "repo": "joblib",
-                    "stars": 4420,
+                    "stars": 4419,
                     "topics": [
                       "caching",
                       "memoization",
@@ -498,11 +498,11 @@
                     "id": 843222,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-28T17:22:44Z",
-                    "open_issues": 2170,
+                    "last_commit": "2026-12-01T09:22:47Z",
+                    "open_issues": 2157,
                     "owner": "scikit-learn",
                     "repo": "scikit-learn",
-                    "stars": 68381,
+                    "stars": 68406,
                     "topics": [
                       "data-analysis",
                       "data-science",
@@ -639,11 +639,11 @@
                     "id": 843222,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-28T17:22:44Z",
-                    "open_issues": 2170,
+                    "last_commit": "2026-12-01T09:22:47Z",
+                    "open_issues": 2157,
                     "owner": "scikit-learn",
                     "repo": "scikit-learn",
-                    "stars": 68381,
+                    "stars": 68406,
                     "topics": [
                       "data-analysis",
                       "data-science",
@@ -1692,10 +1692,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-27T09:21:49Z",
-                    "open_issues": 599,
+                    "open_issues": 600,
                     "owner": "facebookresearch",
                     "repo": "detectron2",
-                    "stars": 35014,
+                    "stars": 35015,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:36:16.204Z"
@@ -2048,11 +2048,11 @@
                     "id": 151619717,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2025,
+                    "last_commit": "2026-11-30T23:25:38Z",
+                    "open_issues": 2026,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39595,
+                    "stars": 39617,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -2609,7 +2609,7 @@
                     "open_issues": 14,
                     "owner": "yzhao062",
                     "repo": "anomaly-detection-resources",
-                    "stars": 9462,
+                    "stars": 9463,
                     "topics": [
                       "anomaly-detection",
                       "awesome",
@@ -2696,7 +2696,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:56:08.831Z",
+    "last_updated": "2026-12-01T10:09:56.231Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Everything about class-imbalanced/long-tail learning: papers, codes, frameworks, and libraries | 有关类别不平衡/长尾学习的一切：论文、代码、框架与库",
